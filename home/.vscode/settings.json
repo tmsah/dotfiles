@@ -17,13 +17,16 @@
   "files.insertFinalNewline": true,                         // ファイル末尾に改行を挿入
   "files.trimTrailingWhitespace": true,                     // 保存時に末尾の空白を削除
 
-  "update.showReleaseNotes": false,                         // アップデート後のリリースノート表示を無効化
+  "security.workspace.trust.enabled": false,                // ワークスペースの信頼確認を無効化（常に信頼）
+
+  "update.showReleaseNotes": false,                        // アップデート後のリリースノート表示を無効化
   "workbench.colorCustomizations": {
     "editor.lineHighlightBackground": "#333333",          // 現在行の背景色
     "editorCursor.foreground": "#00ff00"                  // カーソルの色
   },
 
   // ---- 拡張機能設定 ----
+  "claudeCode.hideOnboarding": true,                        // Claude Codeのオンボーディング表示を非表示
   "claudeCode.preferredLocation": "panel",                  // Claude Codeパネルの表示位置
   "gitlens.codeLens.enabled": false,                        // GitLensのCode Lensを無効化
 
