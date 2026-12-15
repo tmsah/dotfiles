@@ -27,6 +27,7 @@
 
   // ---- 拡張機能設定 ----
   "claudeCode.hideOnboarding": true,                        // Claude Codeのオンボーディング表示を非表示
+  "claudeCode.newLook": true,                               // Claude Codeの新しい見た目を有効化
   "claudeCode.preferredLocation": "panel",                  // Claude Codeパネルの表示位置
   "gitlens.codeLens.enabled": false,                        // GitLensのCode Lensを無効化
 
