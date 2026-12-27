@@ -22,6 +22,7 @@ link .oh-my-zsh/custom/docker.zsh \
 echo -e "\n[Claude]"
 link .claude/settings.json "$HOME/.claude/settings.json"
 link .claude/CLAUDE.md     "$HOME/.claude/CLAUDE.md"
+link .claude/scripts/watch-verrou.sh "$HOME/.claude/scripts/watch-verrou.sh"
 
 # --- VSCode 設定 ---
 echo -e "\n[VSCode]"
